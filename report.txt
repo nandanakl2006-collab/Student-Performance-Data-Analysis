@@ -1,0 +1,14 @@
+
+STUDENT PERFORMANCE ANALYSIS REPORT
+
+Total Students: 10
+Average Marks: 86.00
+Highest Marks: 95.00
+Lowest Marks: 75.00
+
+Department-wise Average Marks:
+
+Department
+CSE    86.666667
+ECE    79.666667
+ISE    90.250000

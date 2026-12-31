@@ -1,0 +1,11 @@
+Student_ID,Name,Department,Marks,Attendance
+101,Nandana,ISE,85,90
+102,Rahul,CSE,90,95
+103,Priya,ECE,78,85
+104,Anu,ISE,92,98
+105,Kiran,CSE,88,92
+106,Sneha,ECE,75,80
+107,Arjun,ISE,95,96
+108,Megha,CSE,82,88
+109,Ravi,ECE,,75
+110,Pooja,ISE,89,
